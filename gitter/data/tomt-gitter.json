@@ -1,0 +1,195 @@
+{
+ "version": 1,
+ "opdateret": "2026-12-02",
+ "tags": {
+  "B": "Behandling og doser",
+  "S": "Sikkerhed og eskalering",
+  "A": "Anamnese-fokus",
+  "P": "Paraklinik og tolkning",
+  "D": "Diagnose og differentialdiagnoser",
+  "O": "Objektiv undersøgelse",
+  "T": "Tidsstyring",
+  "K": "Kommunikation",
+  "F": "Opfølgning og langtidsplan"
+ },
+ "temaer": [
+  {
+   "nr": "01",
+   "navn": "Introduktion og patientforløb på tværs",
+   "figurer": []
+  },
+  {
+   "nr": "02",
+   "navn": "Smerter i ØNH, stridor og hæshed",
+   "figurer": []
+  },
+  {
+   "nr": "03",
+   "navn": "Sundhedsjura",
+   "figurer": []
+  },
+  {
+   "nr": "04",
+   "navn": "Hjertebanken",
+   "figurer": []
+  },
+  {
+   "nr": "05",
+   "navn": "Brystsmerter",
+   "figurer": []
+  },
+  {
+   "nr": "06",
+   "navn": "Svimmelhed, synkope og nærsynkope",
+   "figurer": []
+  },
+  {
+   "nr": "07",
+   "navn": "Klargøring af kirurgisk patient",
+   "figurer": []
+  },
+  {
+   "nr": "08",
+   "navn": "Vægttab",
+   "figurer": []
+  },
+  {
+   "nr": "09",
+   "navn": "Hoste og åndenød",
+   "figurer": []
+  },
+  {
+   "nr": "10",
+   "navn": "Træthed",
+   "figurer": []
+  },
+  {
+   "nr": "11",
+   "navn": "Rygsmerter og ledsmerter",
+   "figurer": []
+  },
+  {
+   "nr": "12",
+   "navn": "Retsmedicin",
+   "figurer": []
+  },
+  {
+   "nr": "13",
+   "navn": "Patologi",
+   "figurer": []
+  },
+  {
+   "nr": "14",
+   "navn": "Isolation, hygiejne og antibiotika",
+   "figurer": []
+  },
+  {
+   "nr": "15",
+   "navn": "Bevægeapparatet relateret til traumer og skader",
+   "figurer": []
+  },
+  {
+   "nr": "16",
+   "navn": "Ændret afføringsmønster",
+   "figurer": []
+  },
+  {
+   "nr": "17",
+   "navn": "Hovedpine",
+   "figurer": []
+  },
+  {
+   "nr": "18",
+   "navn": "Akutte mavesmerter",
+   "figurer": []
+  },
+  {
+   "nr": "19",
+   "navn": "Palpable knuder",
+   "figurer": []
+  },
+  {
+   "nr": "20",
+   "navn": "Feber",
+   "figurer": []
+  },
+  {
+   "nr": "21",
+   "navn": "Transfusion",
+   "figurer": []
+  },
+  {
+   "nr": "22",
+   "navn": "Funktionstab og lammelser (neuro)",
+   "figurer": []
+  },
+  {
+   "nr": "23",
+   "navn": "EKG",
+   "figurer": []
+  },
+  {
+   "nr": "24",
+   "navn": "Røntgen",
+   "figurer": []
+  },
+  {
+   "nr": "25",
+   "navn": "Syre-base",
+   "figurer": []
+  },
+  {
+   "nr": "26",
+   "navn": "Syg uden oplagt forklaring",
+   "figurer": []
+  },
+  {
+   "nr": "27",
+   "navn": "Smertebehandling, palliation og behandlingsniveau",
+   "figurer": []
+  },
+  {
+   "nr": "28",
+   "navn": "Nyrepåvirkning og ødemer",
+   "figurer": []
+  },
+  {
+   "nr": "29",
+   "navn": "Genoplivning",
+   "figurer": []
+  },
+  {
+   "nr": "30",
+   "navn": "Påvirket blodtryk",
+   "figurer": []
+  },
+  {
+   "nr": "31",
+   "navn": "Konfusion og bevidstløshed",
+   "figurer": []
+  },
+  {
+   "nr": "32",
+   "navn": "Den hyperakutte patient",
+   "figurer": []
+  },
+  {
+   "nr": "33",
+   "navn": "Livsstilssygdomme og kroniske lidelser",
+   "figurer": []
+  },
+  {
+   "nr": "34",
+   "navn": "Ultralyd",
+   "figurer": []
+  },
+  {
+   "nr": "35",
+   "navn": "Eksamen og OSCE",
+   "figurer": []
+  }
+ ],
+ "cases": [],
+ "quizzer": [],
+ "regioner": {}
+}

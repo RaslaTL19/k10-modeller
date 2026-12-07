@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "opdateret": "2026-12-02",
+ "tags": {
+  "B": "Behandling og doser",
+  "S": "Sikkerhed og eskalering",
+  "A": "Anamnese-fokus",
+  "P": "Paraklinik og tolkning",
+  "D": "Diagnose og differentialdiagnoser",
+  "O": "Objektiv undersøgelse",
+  "T": "Tidsstyring",
+  "K": "Kommunikation",
+  "F": "Opfølgning og langtidsplan"
+ },
+ "temaer": [
+  {
+   "nr": "01",
+   "navn": "Introduktion og patientforløb på tværs",
+   "figurer": []
+  },
+  {
+   "nr": "02",
+   "navn": "Smerter i ØNH, stridor og hæshed",
+   "figurer": []
+  },
+  {
+   "nr": "03",
+   "navn": "Sundhedsjura",
+   "figurer": []
+  },
+  {
+   "nr": "04",
+   "navn": "Hjertebanken",
+   "figurer": []
+  },
+  {
+   "nr": "05",
+   "navn": "Brystsmerter",
+   "figurer": []
+  },
+  {
+   "nr": "06",
+   "navn": "Svimmelhed, synkope og nærsynkope",
+   "figurer": []
+  },
+  {
+   "nr": "07",
+   "navn": "Klargøring af kirurgisk patient",
+   "figurer": []
+  },
+  {
+   "nr": "08",
+   "navn": "Vægttab",
+   "figurer": []
+  },
+  {
+   "nr": "09",
+   "navn": "Hoste og åndenød",
+   "figurer": []
+  },
+  {
+   "nr": "10",
+   "navn": "Træthed",
+   "figurer": []
+  },
+  {
+   "nr": "11",
+   "navn": "Rygsmerter og ledsmerter",
+   "figurer": []
+  },
+  {
+   "nr": "12",
+   "navn": "Retsmedicin",
+   "figurer": []
+  },
+  {
+   "nr": "13",
+   "navn": "Patologi",
+   "figurer": []
+  },
+  {
+   "nr": "14",
+   "navn": "Isolation, hygiejne og antibiotika",
+   "figurer": []
+  },
+  {
+   "nr": "15",
+   "navn": "Bevægeapparatet relateret til traumer og skader",
+   "figurer": []
+  },
+  {
+   "nr": "16",
+   "navn": "Ændret afføringsmønster",
+   "figurer": []
+  },
+  {
+   "nr": "17",
+   "navn": "Hovedpine",
+   "figurer": []
+  },
+  {
+   "nr": "18",
+   "navn": "Akutte mavesmerter",
+   "figurer": []
+  },
+  {
+   "nr": "19",
+   "navn": "Palpable knuder",
+   "figurer": []
+  },
+  {
+   "nr": "20",
+   "navn": "Feber",
+   "figurer": []
+  },
+  {
+   "nr": "21",
+   "navn": "Transfusion",
+   "figurer": []
+  },
+  {
+   "nr": "22",
+   "navn": "Funktionstab og lammelser (neuro)",
+   "figurer": []
+  },
+  {
+   "nr": "23",
+   "navn": "EKG",
+   "figurer": []
+  },
+  {
+   "nr": "24",
+   "navn": "Røntgen",
+   "figurer": []
+  },
+  {
+   "nr": "25",
+   "navn": "Syre-base",
+   "figurer": []
+  },
+  {
+   "nr": "26",
+   "navn": "Syg uden oplagt forklaring",
+   "figurer": []
+  },
+  {
+   "nr": "27",
+   "navn": "Smertebehandling, palliation og behandlingsniveau",
+   "figurer": []
+  },
+  {
+   "nr": "28",
+   "navn": "Nyrepåvirkning og ødemer",
+   "figurer": []
+  },
+  {
+   "nr": "29",
+   "navn": "Genoplivning",
+   "figurer": []
+  },
+  {
+   "nr": "30",
+   "navn": "Påvirket blodtryk",
+   "figurer": []
+  },
+  {
+   "nr": "31",
+   "navn": "Konfusion og bevidstløshed",
+   "figurer": []
+  },
+  {
+   "nr": "32",
+   "navn": "Den hyperakutte patient",
+   "figurer": []
+  },
+  {
+   "nr": "33",
+   "navn": "Livsstilssygdomme og kroniske lidelser",
+   "figurer": []
+  },
+  {
+   "nr": "34",
+   "navn": "Ultralyd",
+   "figurer": []
+  },
+  {
+   "nr": "35",
+   "navn": "Eksamen og OSCE",
+   "figurer": []
+  }
+ ],
+ "eksempeldata": true,
+ "advarsel": "EKSEMPELDATA. To opdigtede cases, der kun viser, hvordan gitteret ser ud med tal. Slet dem, før du logger din egen træning.",
+ "cases": [
+  {
+   "id": "eksempel-a",
+   "tema": "25",
+   "navn": "EKSEMPEL A (opdigtet)",
+   "diagnose": "EKSEMPELDATA – opdigtet",
+   "type": "Mundtlig øvecase",
+   "kilde": "EKSEMPELDATA",
+   "billede": null,
+   "kort": null,
+   "attempts": [
+    {
+     "dato": "2026-11-20",
+     "score": 12,
+     "max": 20,
+     "alvorlig_fejl": false,
+     "alvorlig_fejl_aarsag": null,
+     "provisional": false,
+     "ugyldig": false,
+     "afbrudt": false,
+     "note": "EKSEMPELDATA – opdigtet forsøg.",
+     "svagheder": [
+      {
+       "t": "EKSEMPEL: nævnte ikke præparat og dosis",
+       "tag": "B"
+      },
+      {
+       "t": "EKSEMPEL: tolkede ikke kompensationen trinvist",
+       "tag": "P"
+      }
+     ],
+     "domains": [
+      [
+       "Anamnese",
+       3,
+       5
+      ],
+      [
+       "Undersøgelse",
+       3,
+       5
+      ],
+      [
+       "Plan",
+       3,
+       5
+      ],
+      [
+       "Kommunikation",
+       3,
+       5
+      ]
+     ],
+     "domain_note": "EKSEMPEL: vælg selv domæner og maks-point."
+    }
+   ],
+   "styrker": [
+    "EKSEMPEL: startede med ABCDE"
+   ],
+   "nuggets": [
+    "EKSEMPEL: skriv kun dine egne pointer efter casen."
+   ],
+   "leitner": {
+    "boks": 2,
+    "due": "2026-11-27",
+    "sidst": "2026-11-20"
+   }
+  },
+  {
+   "id": "eksempel-b",
+   "tema": "30",
+   "navn": "EKSEMPEL B (opdigtet)",
+   "diagnose": "EKSEMPELDATA – opdigtet",
+   "type": "Akutsimulation (opkald)",
+   "kilde": "EKSEMPELDATA",
+   "billede": null,
+   "kort": null,
+   "attempts": [
+    {
+     "dato": "2026-11-18",
+     "score": 14,
+     "max": 20,
+     "alvorlig_fejl": false,
+     "alvorlig_fejl_aarsag": null,
+     "provisional": true,
+     "ugyldig": false,
+     "afbrudt": false,
+     "note": "EKSEMPELDATA – foreløbig, opdigtet.",
+     "svagheder": [
+      {
+       "t": "EKSEMPEL: spurgte sent til medicin og allergi",
+       "tag": "A"
+      },
+      {
+       "t": "EKSEMPEL: eskalerede ikke tydeligt",
+       "tag": "S"
+      }
+     ],
+     "domains": [
+      [
+       "Anamnese",
+       3,
+       5
+      ],
+      [
+       "Undersøgelse",
+       4,
+       5
+      ],
+      [
+       "Plan",
+       3,
+       5
+      ],
+      [
+       "Kommunikation",
+       4,
+       5
+      ]
+     ],
+     "domain_note": "EKSEMPEL."
+    }
+   ],
+   "styrker": [
+    "EKSEMPEL: systematisk ABCDE"
+   ],
+   "nuggets": [
+    "EKSEMPEL."
+   ],
+   "leitner": {
+    "boks": 3,
+    "due": "2026-12-03",
+    "sidst": "2026-11-18"
+   }
+  }
+ ],
+ "quizzer": [
+  [
+   "2026-10-24",
+   "EKSEMPEL: opdigtet quiz",
+   3,
+   5
+  ]
+ ],
+ "regioner": {}
+}

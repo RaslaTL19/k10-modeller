@@ -1,0 +1,353 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K10-træningsgitter",
+  "description": "Datamodel for ét lokalt træningsgitter. Gemmes typisk i localStorage under nøglen k10:traeningsgitter-v1 og kan eksporteres som JSON.",
+  "type": "object",
+  "required": [
+    "version",
+    "opdateret",
+    "tags",
+    "temaer",
+    "cases"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "opdateret": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Seneste ændring, ISO-dato i den studerendes lokale zone."
+    },
+    "tags": {
+      "type": "object",
+      "description": "Koder for svaghedstyper. Standard: B S A P D O T K F.",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "temaer": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "nr",
+          "navn",
+          "figurer"
+        ],
+        "properties": {
+          "nr": {
+            "type": "string",
+            "pattern": "^\\d{2}$"
+          },
+          "navn": {
+            "type": "string"
+          },
+          "figurer": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Se README."
+          }
+        }
+      }
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/case"
+      }
+    },
+    "quizzer": {
+      "type": "array",
+      "description": "Valgfrie skriftlige quizzer: [dato, titel, score, max].",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          }
+        ],
+        "minItems": 4,
+        "maxItems": 4
+      }
+    },
+    "regioner": {
+      "type": "object",
+      "description": "Valgfri temaoversigt med mønstre efter flere forsøg. Udfyldes først når den studerende selv har data.",
+      "additionalProperties": {
+        "$ref": "#/$defs/region"
+      }
+    }
+  },
+  "$defs": {
+    "case": {
+      "type": "object",
+      "required": [
+        "id",
+        "tema",
+        "navn",
+        "type",
+        "attempts"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Se README."
+        },
+        "tema": {
+          "type": "string",
+          "pattern": "^\\d{2}$"
+        },
+        "navn": {
+          "type": "string"
+        },
+        "diagnose": {
+          "type": "string",
+          "description": "Udfyldes FØRST efter at casen er kørt. Tom indtil da. Skriv ikke facit ind på forhånd."
+        },
+        "type": {
+          "type": "string",
+          "examples": [
+            "Mundtlig øvecase",
+            "Akutsimulation (opkald)",
+            "Skriftlig quiz"
+          ]
+        },
+        "kilde": {
+          "type": "string",
+          "description": "Kun titel og sidetal, fx «Medicinske og kirurgiske cases I, kap. X, s. YY–ZZ». Ingen citeret brødtekst."
+        },
+        "billede": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kort": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attempts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attempt"
+          }
+        },
+        "styrker": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "nuggets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Se README."
+        },
+        "leitner": {
+          "$ref": "#/$defs/leitner"
+        }
+      }
+    },
+    "attempt": {
+      "type": "object",
+      "required": [
+        "max"
+      ],
+      "properties": {
+        "dato": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Udelades eller null hvis forsøget ikke er scoret (afbrudt, ugyldigt, kun trænet)."
+        },
+        "max": {
+          "type": "number",
+          "description": "Se README."
+        },
+        "alvorlig_fejl": {
+          "type": "boolean"
+        },
+        "alvorlig_fejl_aarsag": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provisional": {
+          "type": "boolean",
+          "description": "Foreløbig score, fx ved usikker scoring."
+        },
+        "ugyldig": {
+          "type": "boolean"
+        },
+        "afbrudt": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string"
+        },
+        "svagheder": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "t",
+              "tag"
+            ],
+            "properties": {
+              "t": {
+                "type": "string"
+              },
+              "tag": {
+                "type": "string",
+                "enum": [
+                  "B",
+                  "S",
+                  "A",
+                  "P",
+                  "D",
+                  "O",
+                  "T",
+                  "K",
+                  "F"
+                ]
+              }
+            }
+          }
+        },
+        "domains": {
+          "type": "array",
+          "description": "Se README.",
+          "items": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "minItems": 3,
+            "maxItems": 3
+          }
+        },
+        "domain_note": {
+          "type": "string"
+        }
+      }
+    },
+    "leitner": {
+      "type": "object",
+      "required": [
+        "boks",
+        "due",
+        "sidst"
+      ],
+      "properties": {
+        "boks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "0 = ny/ikke placeret, 1–5 som i intervaltabellen."
+        },
+        "due": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "sidst": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "region": {
+      "type": "object",
+      "properties": {
+        "titel": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "kort": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "monstre": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "titel": {
+                "type": "string"
+              },
+              "punkter": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "t",
+                    "src"
+                  ],
+                  "properties": {
+                    "t": {
+                      "type": "string"
+                    },
+                    "src": {
+                      "type": "string",
+                      "description": "Titel og sider, ikke citat."
+                    },
+                    "miss": {
+                      "type": "string",
+                      "description": "Kun den studerendes egne dokumenterede miss."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "brief": {
+          "type": "array"
+        },
+        "undervisning": {
+          "type": "array"
+        },
+        "kryds": {
+          "type": "array"
+        }
+      }
+    }
+  }
+}

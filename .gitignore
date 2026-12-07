@@ -1,0 +1,22 @@
+# secrets and local environment – never commit
+.env
+.env*
+!.env.example
+
+# hosting / tooling
+.vercel/
+node_modules/
+dist/
+
+# local dev artefacts
+.DS_Store
+*.log
+logs/
+tmp/
+.tmp/
+*.tmp
+
+# screenshots from manual checks (page images live in <side>/img/ and stay tracked)
+shots/
+screenshots/
+/*.png

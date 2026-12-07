@@ -1,0 +1,351 @@
+{
+ "note": "EKG-billeder på AKS-siden. Kun billeder, der allerede var på live-siden, med samme kilde-URL og licensmærkat. LITFL-billeder er CC BY-NC-SA 4.0 og er ændret: beskåret og nedskaleret fra originalen. AKS-siden deles derfor på ikke-kommercielle vilkår (BY-NC-SA). Ingen AI-genererede kurver.",
+ "count": 32,
+ "images": [
+  {
+   "file": "img/ekg-lm1.png",
+   "source_url": "https://litfl.com/shock-syncope-and-severe-chest-pain/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Exigency 014 (Ed Burns): Shock, syncope and severe chest pain",
+   "used_in": [
+    "occ-lm"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-lm2.png",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4945673/",
+   "license_label_on_page": "CC BY 4.0",
+   "credit": "Schwaiger JP, Mair J. Left main occlusion – a classic electrocardiogram. Wien Klin Wochenschr 2016, fig. 1",
+   "used_in": [
+    "occ-lm"
+   ],
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-lm3.png",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345773/",
+   "license_label_on_page": "CC BY 3.0 (Cureus)",
+   "credit": "ST-segment elevation in lead aVR with global ST-segment depression: never neglect LMCA occlusion. Cureus 2022, fig. 1",
+   "used_in": [
+    "occ-lm"
+   ],
+   "license_note": "Siden skrev tidligere CC BY 4.0; Europe PMC full-text XML angiver CC BY 3.0. Rettet.",
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-pl1.png",
+   "source_url": "https://litfl.com/anterior-myocardial-infarction-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Anterior Myocardial Infarction (Burns & Buttner), ostial LAD-eksempel",
+   "used_in": [
+    "occ-plad"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-pl2.png",
+   "source_url": "https://litfl.com/anterior-myocardial-infarction-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Anterior Myocardial Infarction, proksimal LAD-eksempel",
+   "used_in": [
+    "occ-plad"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-pl3.png",
+   "source_url": "https://litfl.com/anterior-myocardial-infarction-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Anterior Myocardial Infarction, tombstoning-eksempel",
+   "used_in": [
+    "occ-plad"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-we2.png",
+   "source_url": "https://litfl.com/wellens-syndrome-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Library: Wellens Syndrome, eksempel 5(b) (paramediciner Andrew Bishop)",
+   "used_in": [
+    "occ-plad"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-we1.png",
+   "source_url": "https://litfl.com/wellens-syndrome-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Library: Wellens Syndrome, eksempel 3 (Wellens type B)",
+   "used_in": [
+    "occ-plad"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-we3.png",
+   "source_url": "https://litfl.com/wellens-syndrome-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Library: Wellens Syndrome, 'But is this Wellens?' (først postet som Wellens)",
+   "used_in": [
+    "occ-plad"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-ml1.png",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11301133/",
+   "license_label_on_page": "CC BY 4.0",
+   "credit": "Case report: Wellens syndrome in acute critical coronary occlusion saved by collateral. F1000Research 2024, fig. 1",
+   "used_in": [
+    "occ-mlad"
+   ],
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-ml2.png",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8142412/",
+   "license_label_on_page": "CC BY 4.0",
+   "credit": "Case report: Unrecognized perforation into the anterior interventricular vein complicating PCI for anterior STEMI. Clin Case Rep 2021, fig. 1",
+   "used_in": [
+    "occ-mlad"
+   ],
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-ml3.png",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8216647/",
+   "license_label_on_page": "CC BY (Cureus)",
+   "credit": "Case report: Successful Percutaneous Balloon Angioplasty in a Patient Presenting With STEMI and Acute Intracranial Hemorrhage. Cureus 2021, fig. 1",
+   "used_in": [
+    "occ-mlad"
+   ],
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-ml4.png",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872601/",
+   "license_label_on_page": "CC BY 4.0",
+   "credit": "Case report: Blunt Chest Trauma Causing a Displaced Sternal Fracture and STEMI. Clin Pract Cases Emerg Med 2021, Image 1 (øverst, præhospitalt EKG)",
+   "used_in": [
+    "occ-mlad"
+   ],
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-cx1.png",
+   "source_url": "https://litfl.com/lateral-stemi-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Lateral STEMI, inferolateralt eksempel",
+   "used_in": [
+    "occ-lcx"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-cx3.png",
+   "source_url": "https://litfl.com/lateral-stemi-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Lateral STEMI, inferoposterolateralt eksempel",
+   "used_in": [
+    "occ-lcx"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-cx2.png",
+   "source_url": "https://litfl.com/lateral-stemi-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Lateral STEMI, 'recent high lateral MI' (oprindeligt fra Dr Smith's ECG Blog)",
+   "used_in": [
+    "occ-lcx"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-rv1.png",
+   "source_url": "https://litfl.com/right-ventricular-infarction-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Right Ventricular Infarction, eksempel 1",
+   "used_in": [
+    "occ-prca"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-rv2.png",
+   "source_url": "https://litfl.com/right-ventricular-infarction-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Right Ventricular Infarction, samme patient med V4R",
+   "used_in": [
+    "occ-prca"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-rv3.png",
+   "source_url": "https://litfl.com/right-ventricular-infarction-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Right Ventricular Infarction, 'same patient, 9 minutes later'",
+   "used_in": [
+    "occ-prca"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-dr1.png",
+   "source_url": "https://litfl.com/inferior-stemi-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL: Inferior STEMI, 'hyperacute inferior STEMI'",
+   "used_in": [
+    "occ-drca"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-dr2.png",
+   "source_url": "https://assets.cureus.com/uploads/case_report/pdf/106646/20221020-22675-6p0zkz.pdf",
+   "license_label_on_page": "CC BY (Cureus)",
+   "credit": "Nwaobi m.fl.: A Peculiar Case of Recurrent Coronary Artery Thrombosis. Cureus 2022;14:e29357, fig. 1",
+   "used_in": [
+    "occ-drca"
+   ],
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-dr3.png",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11319729/",
+   "license_label_on_page": "CC BY 4.0",
+   "credit": "Kurisu m.fl.: Apical Acute Myocardial Infarction Due to Occluded Posterior Descending Branch of the Right Coronary Artery Concomitant With Short Left Anterior Descending Artery. Cureus 2024;16:e64485, fig. 1",
+   "used_in": [
+    "occ-drca"
+   ],
+   "category": "CC BY (open access)"
+  },
+  {
+   "file": "img/ekg-sa1.png",
+   "source_url": "https://litfl.com/normal-sinus-rhythm-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Library: Normal Sinus Rhythm (rask 18-årig mand)",
+   "used_in": [
+    "san"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-sa2.png",
+   "source_url": "https://litfl.com/sinus-bradycardia-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Library: Sinus Bradycardia (15-årig pige med anorexia nervosa)",
+   "used_in": [
+    "san"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-sa3.png",
+   "source_url": "https://litfl.com/sinoatrial-exit-block-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Library: Sinoatrial Exit Block, eksempel 2 (billede: Dr Smith's ECG Blog)",
+   "used_in": [
+    "san"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-sa5.png",
+   "source_url": "https://litfl.com/inferior-stemi-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen.",
+   "credit": "LITFL ECG Library: Inferior STEMI, sidste eksempel",
+   "used_in": [
+    "san"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-litlbbb.webp",
+   "source_url": "https://litfl.com/left-bundle-branch-block-lbbb-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen. · gjort gråtonet, gitteret lysnet og nedskaleret for filstørrelsens skyld",
+   "credit": "LITFL ECG Library, «Left Bundle Branch Block (LBBB)» (Ed Burns & Robert Buttner), Example 1",
+   "used_in": [
+    "lbbb"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-litrbbb.webp",
+   "source_url": "https://litfl.com/right-bundle-branch-block-rbbb-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen. · gjort gråtonet og nedskaleret for filstørrelsens skyld",
+   "credit": "LITFL ECG Library, «Right Bundle Branch Block (RBBB)» (Ed Burns & Robert Buttner), Example 2: «Isolated RBBB»",
+   "used_in": [
+    "rbbb"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-svtavnrt.webp",
+   "source_url": "https://litfl.com/supraventricular-tachycardia-svt-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen. · udsnit, gråtonet og nedskaleret",
+   "credit": "LITFL ECG Library, «Supraventricular Tachycardia (SVT)», Example 1a: Slow-Fast (Typical) AVNRT – udsnit af V1, V2 og II",
+   "used_in": [
+    "avnrt"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-svtavrt.webp",
+   "source_url": "https://litfl.com/atrioventricular-re-entry-tachycardia-avrt/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen. · udsnit, gråtonet og nedskaleret",
+   "credit": "LITFL ECG Library, «Atrioventricular Re-entry Tachycardia (AVRT)», Example 1A: ortodrom AVRT – udsnit af V1 og III",
+   "used_in": [
+    "avrt"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-brug12.webp",
+   "source_url": "https://litfl.com/brugada-syndrome-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen. · gråtonet og nedskaleret",
+   "credit": "LITFL ECG Library, «Brugada Syndrome»: rigtigt 12-aflednings-EKG, Brugada type 1",
+   "used_in": [
+    "brugada"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  },
+  {
+   "file": "img/ekg-brugv1v2.webp",
+   "source_url": "https://litfl.com/brugada-syndrome-ecg-library/",
+   "license_label_on_page": "LITFL ECG Library (Burns & Buttner), CC BY-NC-SA 4.0. Beskåret og nedskaleret fra originalen. · udsnit, gråtonet",
+   "credit": "Samme LITFL-EKG: udsnit af V1–V2",
+   "used_in": [
+    "brugada"
+   ],
+   "category": "LITFL CC BY-NC-SA 4.0 (fra live-siden)",
+   "modifications": "Beskåret og nedskaleret fra originalen."
+  }
+ ]
+}
