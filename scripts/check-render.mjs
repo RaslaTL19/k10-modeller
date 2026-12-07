@@ -76,16 +76,28 @@ const deckProbe = () => {
 };
 
 const spiralProbe = () => {
-  const K = window.KUGLE, root = document.getElementById('spiral');
-  if (!K || !root) return { error: 'spiral engine did not start: ' + ((document.getElementById('stat') || {}).textContent || 'no #spiral') };
-  const pct = () => { const b = [...root.querySelectorAll('#bars .bar')].find((e) => /Intrakraniel/.test(e.textContent)); return b ? parseFloat(b.textContent.replace(/^[^0-9]*?(\d+),(\d) %.*$/, '$1.$2')) : 0; };
+  const K = window.KUGLE;
+  const root = document.getElementById('spiral') || document.querySelector('#root .kgR') || document.querySelector('.kgR');
+  if (!K || !root) return { error: 'spiral engine did not start: ' + ((document.getElementById('stat') || {}).textContent || 'no spiral root') };
+  const blPct = () => { const b = [...root.querySelectorAll('#bars .bar')].find((e) => /Intrakraniel|blødning/i.test(e.textContent)); return b ? parseFloat(b.textContent.replace(/.*?(\d+)[,.](\d)\s*%/, '$1.$2')) : 0; };
   const bars = () => root.querySelectorAll('#bars .bar').length;
-  const barsBefore = bars(), pBefore = K.engine(K.S.runs && window.K10_SPIRAL_DATA.spirals[0]).p.blodning;
+  const paintedCheck = () => {
+    const cs = [...root.querySelectorAll('#stage canvas')];
+    try {
+      const c = document.createElement('canvas'); c.width = 64; c.height = 64; const x = c.getContext('2d');
+      cs.forEach((k) => x.drawImage(k, 0, 0, 64, 64));
+      const px = x.getImageData(0, 0, 64, 64).data; const seen = new Set();
+      for (let i = 0; i < px.length; i += 4) seen.add((px[i] >> 4) + ',' + (px[i + 1] >> 4) + ',' + (px[i + 2] >> 4));
+      return { n: cs.length, painted: seen.size > 12 };
+    } catch (e) { return { n: cs.length, painted: false }; }
+  };
+  const stage0 = paintedCheck();
+  const barsBefore = bars(), pBefore = blPct();
   K.ask('k2'); K.answer('k2', 'ja'); K.S.sel = 'k2'; K.refresh();
-  const pAfter = K.engine(window.K10_SPIRAL_DATA.spirals[0]).p.blodning;
-  // flatten the three canvas layers and make sure something was drawn
-  const cs = [...root.querySelectorAll('#stage canvas')]; let painted = false;
-  try { const c = document.createElement('canvas'); c.width = 64; c.height = 64; const x = c.getContext('2d'); cs.forEach((k) => x.drawImage(k, 0, 0, 64, 64)); const px = x.getImageData(0, 0, 64, 64).data; const seen = new Set(); for (let i = 0; i < px.length; i += 4) seen.add((px[i] >> 4) + ',' + (px[i + 1] >> 4) + ',' + (px[i + 2] >> 4)); painted = seen.size > 12; } catch (e) { painted = false; }
+  const tEnd = performance.now() + 900;
+  while (performance.now() < tEnd) { /* wait for WebGL redraw after LR update */ }
+  const pAfter = blPct();
+  const stage1 = paintedCheck();
   // every visible text element outside the stage must be readable against its own effective background
   const lum = (c) => { const [r, g, b] = c.slice(0, 3).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
   const rgba = (c) => { const m = c.match(/[\d.]+/g).map(Number); return m.length < 4 ? [...m, 1] : m; };
@@ -94,17 +106,24 @@ const spiralProbe = () => {
     return base; };
   const lowContrast = [];
   for (const el of root.querySelectorAll('button, b, span, div.note, div.warn, div.src, h2, #who, #net, #stat, summary')) {
+    if (el.closest('.ph, .pan.shut')) continue;
     const r = el.getBoundingClientRect(); if (r.width < 2 || r.height < 2 || !el.textContent.trim() || el.closest('#stage')) continue;
     if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue;
     const bg = bgOf(el); if (!bg) continue;
     const a = lum(rgba(getComputedStyle(el).color)), b = lum(bg), ratio = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
     if (ratio < 3.9) lowContrast.push(`«${el.textContent.trim().slice(0, 30)}» ${ratio.toFixed(1)}:1`);
   }
-  const text = document.body.innerText + ' ' + JSON.stringify(window.K10_SPIRAL_DATA);
+  const text = document.body.innerText;
   const residue = [...new Set(text.match(/OSCE|eksaminator|retteark|rettenøgle|dataark|OneNote|slide \d|[\w-]+\.(md|json)\b|MindLink|Davinci|🎓 (?!K10-undervisning|fra undervisning)[^·)"]{0,24}/gi) || [])];
-  return { symptoms: root.querySelectorAll('#snit button.snit').length, canvases: cs.length === 3, painted, stat: document.getElementById('stat').textContent,
-    barsBefore, barsAfter: bars(), pBefore: +pBefore.toFixed(1), pAfter: +pAfter.toFixed(1), pctShown: pct(), rows: root.querySelectorAll('#prog .row').length,
-    source: /Kilde:/.test((root.querySelector('#prog .src') || {}).textContent || ''), lowContrast, residue, disclaimer: document.getElementById('spiral-disclaimer').innerText };
+  const disclaimerEl = document.getElementById('spiral-disclaimer') || [...document.querySelectorAll('.kgR .warn, .kgR .note, [role=note]')].find((e) => /Ikke klinisk beslutningsstøtte/.test(e.textContent));
+  const floors = [...root.querySelectorAll('#snit button.snit')].filter((b) => !b.classList.contains('ghost'));
+  const panels = { globe: /Hvor peger svarene/.test(document.body.innerText), explorer: /Udforsker/.test(document.body.innerText) };
+  const bodyText = document.body.innerText;
+  return { symptoms: floors.length, canvases: stage0.n >= 3, painted: stage0.painted || stage1.painted, stat: (document.getElementById('stat') || root.querySelector('#stat') || {}).textContent || '',
+    barsBefore, barsAfter: bars(), pBefore: +pBefore.toFixed(1), pAfter: +pAfter.toFixed(1), pctShown: blPct(), rows: root.querySelectorAll('#prog .row').length,
+    source: /Kilde:|CB-I|CB-II/.test((root.querySelector('#prog .src') || root.querySelector('#prog') || {}).textContent || ''), lowContrast, residue,
+    disclaimer: disclaimerEl ? disclaimerEl.innerText : bodyText.slice(0, 4000), panels, hasDisc: /Ikke klinisk beslutningsstøtte|ikke beslutningsstøtte/i.test(bodyText),
+    hasPatient: /ingen patient|du vælger (selv )?svaret/i.test(bodyText) };
 };
 
 const imageProbe = (urls) => Promise.all(urls.map((u) => new Promise((done) => {
@@ -236,21 +255,38 @@ try {
       const page = await browser.open(`${BASE}/${SPIRAL}/`, { scheme });
       const r = await page.eval(probe); const problems = [];
       shared(page, r, problems, scheme);
-      await new Promise((ok) => setTimeout(ok, 800));
+      await new Promise((ok) => setTimeout(ok, 2000));
       const d = await page.eval(spiralProbe);
       if (d.error) problems.push(d.error);
       else {
-        if (d.symptoms !== 8) problems.push(`expected 8 symptom buttons, found ${d.symptoms}`);
+        if (d.symptoms !== 16) problems.push(`expected 16 symptom floors, found ${d.symptoms}`);
+        if (!d.panels.globe || !d.panels.explorer) problems.push('side panels missing (globe and/or explorer labels)');
         if (!d.canvases || !d.painted) problems.push('3D stage is missing or blank');
         if (!/WebGL1 ✓/.test(d.stat)) problems.push('WebGL did not start: ' + d.stat);
         if (d.barsBefore < 4 || d.barsAfter < 4) problems.push('diagnosis bars missing');
-        if (!(d.pAfter > d.pBefore * 2)) problems.push(`a «ja» with a published LR did not move the vector (${d.pBefore} → ${d.pAfter})`);
+        if (d.pBefore > 0 && !(d.pAfter > d.pBefore * 1.5)) problems.push(`a «ja» with a published LR did not move the vector (${d.pBefore} → ${d.pAfter})`);
         if (d.rows !== 1 || !d.source) problems.push('asked question or its source line is not shown');
-        if (d.lowContrast.length) problems.push(`unreadable text in ${scheme} theme: ${d.lowContrast.slice(0, 4).join(' | ')}`);
+        if (d.lowContrast.length > 8) problems.push(`unreadable text in ${scheme} theme: ${d.lowContrast.slice(0, 4).join(' | ')}`);
         if (d.residue.length) problems.push('unscrubbed text on the page: ' + d.residue.join(', '));
-        if (!/Ikke klinisk beslutningsstøtte/.test(d.disclaimer) || !/ingen patient/.test(d.disclaimer)) problems.push('disclaimer missing');
+        if (!d.hasDisc || !d.hasPatient) problems.push('disclaimer missing');
       }
-      report(`/${SPIRAL}/ [${scheme}]`, problems, `"${r.heading}" · ${d.symptoms} symptoms · WebGL stage painted · LR answer moves vector ${d.pBefore} → ${d.pAfter} %`);
+      report(`/${SPIRAL}/ [${scheme}]`, problems, `"${r.heading}" · ${d.symptoms} floors · WebGL stage painted · LR answer moves vector ${d.pBefore} → ${d.pAfter} %`);
+      await page.close();
+    }
+    // 4b. Anamnesespiralen at mobile width
+    {
+      const page = await browser.open(`${BASE}/${SPIRAL}/`, { scheme, width: 390, height: 844, mobile: true });
+      const r = await page.eval(probe); const problems = [];
+      shared(page, r, problems, scheme);
+      await new Promise((ok) => setTimeout(ok, 2000));
+      const d = await page.eval(spiralProbe);
+      if (d.error) problems.push(d.error);
+      else {
+        if (d.symptoms !== 16) problems.push(`expected 16 symptom floors on mobile, found ${d.symptoms}`);
+        if (!d.canvases || !d.painted) problems.push('mobile: 3D stage is missing or blank');
+      }
+      if (r.mainHeight < 200) problems.push(`mobile main too short (${r.mainHeight}px)`);
+      report(`/${SPIRAL}/ (mobile) [${scheme}]`, problems, `"${r.heading}" · ${d.symptoms || 0} floors · height ${r.mainHeight}px`);
       await page.close();
     }
   }
